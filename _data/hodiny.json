@@ -1,0 +1,26 @@
+{
+  "uvod": "Vypadl proud a nejde ani internet. Posuňte čas a podívejte se, co je dobré udělat v první hodině, v noci a po třech dnech.",
+  "etapy": [
+    {"h": 0, "nazev": "Vypadl proud", "titulek": "Nejdřív světlo, potom všechno ostatní", "text": "Svítilna nebo čelovka má ležet tam, kde ji najdete poslepu. Mobil si nechte na volání, ne na svícení. Pak se rozhlédněte: jsou všichni v pořádku? Nezůstal někdo ve výtahu?", "veci": ["svítilna nebo čelovka u postele", "náhradní baterie"]},
+    {"h": 1, "nazev": "Informace", "titulek": "Zjistěte, co se děje, z ověřeného zdroje", "text": "Když nejede internet, funguje rádio na baterie nebo na kličku. Telefon šetřete: krátké zprávy místo dlouhých hovorů, linku 112 jen v nouzi. Neověřené zprávy dál neposílejte.", "veci": ["rádio na baterie nebo kličku", "nabitá powerbanka", "důležitá čísla na papíře"]},
+    {"h": 3, "nazev": "Voda", "titulek": "Voda je i v boileru", "text": "Dokud teče, natočte si vodu do lahví a hrnců. Když přestane, v boileru vám zůstanou desítky litrů. Jak je bezpečně vypustit, si vyzkoušíte v zóně.", "veci": ["lahve nebo kanystr na vodu", "voda alespoň na 3 dny"]},
+    {"h": 12, "nazev": "Noc a teplo", "titulek": "Jedna teplá místnost místo celého bytu", "text": "Stáhněte se do jedné místnosti, zavřete dveře a oblečte se do vrstev. Svíčky jen pod dohledem. Gril ani plynový vařič do bytu nepatří: oxid uhelnatý neucítíte.", "veci": ["teplé oblečení a deky", "termofólie", "zapalovač a sirky"]},
+    {"h": 24, "nazev": "Jídlo a léky", "titulek": "Nejdřív lednice, potom mrazák, potom zásoby", "text": "Jezte to, co se zkazí nejdřív. Trvanlivé jídlo, které se nemusí vařit, nechte na později. Zkontrolujte, jestli máte léky, které pravidelně užíváte, i na další dny.", "veci": ["trvanlivé jídlo bez vaření", "léky na několik dní", "lékárnička se škrtidlem"]},
+    {"h": 72, "nazev": "Evakuace", "titulek": "Když je potřeba odejít, batoh čeká u dveří", "text": "Sbalené evakuační zavazadlo v předsíni znamená, že nehledáte doklady, léky a nabíječku po celém bytě. Prvních 72 hodin mimo domov máte s sebou.", "veci": ["doklady nebo jejich kopie", "hotovost v drobných", "evakuační zavazadlo"], "odkaz": "zavazadla"}
+  ],
+  "legenda": [
+    {"n": "evakuační batoh 30 l", "x": 26, "y": 50},
+    {"n": "lékárnička se škrtidlem", "x": 51, "y": 28},
+    {"n": "voda", "x": 65.5, "y": 29},
+    {"n": "čelovka", "x": 80, "y": 28},
+    {"n": "rádio na kličku", "x": 51, "y": 49},
+    {"n": "powerbanka a kabel", "x": 62.5, "y": 49.5},
+    {"n": "pláštěnka", "x": 73, "y": 49.5},
+    {"n": "teplé ponožky", "x": 83, "y": 47},
+    {"n": "kopie dokladů v obalu", "x": 56.5, "y": 71},
+    {"n": "multitool", "x": 72.5, "y": 64},
+    {"n": "zapalovač", "x": 71, "y": 76.5},
+    {"n": "energetické tyčinky", "x": 82, "y": 65},
+    {"n": "termofólie", "x": 81, "y": 76.5}
+  ]
+}

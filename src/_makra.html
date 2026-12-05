@@ -1,0 +1,7 @@
+{# Obrázek jako v příručce: rám + popisek „Obr. N“ #}
+{% macro obrazek(nazev, alt, cislo='', popisek='', sizes='(min-width: 900px) 50vw, 92vw', eager=None, cls='') -%}
+<figure class="obr {{ cls }}">
+  <div class="obr-ram">{{ img(nazev, alt, sizes=sizes, eager=eager) }}</div>
+  {% if popisek %}<figcaption>{% if cislo %}<span class="obr-c">Obr. {{ cislo }}</span>{% endif %}{{ popisek|t }}</figcaption>{% endif %}
+</figure>
+{%- endmacro %}
