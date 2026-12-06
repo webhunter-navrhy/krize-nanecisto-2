@@ -26,7 +26,21 @@
       "psc": "",
       "mesto": "",
       "zeme": "CZ"
-    }
+    },
+    "osoby": [
+      {
+        "jmeno": "Valérie Čížková",
+        "role": "",
+        "email": "valerie.cizkova@krizenanecisto.cz",
+        "telefon": ""
+      },
+      {
+        "jmeno": "",
+        "role": "",
+        "email": "",
+        "telefon": ""
+      }
+    ]
   },
   "oteviraci_doba": [],
   "sameas": [],
